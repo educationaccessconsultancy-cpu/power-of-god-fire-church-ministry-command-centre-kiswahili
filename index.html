@@ -1,0 +1,874 @@
+<!doctype html>
+<html lang="sw">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101b32">
+<title>Kanisa la Power of God Fire | Kituo Kikuu cha Uongozi wa Huduma</title>
+<style>
+:root{--navy:#101b32;--navy2:#172746;--gold:#d7ad57;--gold2:#f0d28f;--ink:#172235;--muted:#718096;--line:#e5eaf1;--bg:#f3f6fa;--white:#fff;--green:#18794e;--red:#b54747;--blue:#3266a8;--shadow:0 12px 34px rgba(16,27,50,.08)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+body:before{content:"AAMUSH TECHNOLOGIES";position:fixed;top:50%;left:50%;transform:translate(-50%,-50%) rotate(-32deg);font-size:clamp(24px,5vw,58px);font-weight:300;letter-spacing:.24em;color:rgba(16,27,50,.022);white-space:nowrap;pointer-events:none;z-index:0}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+.app{position:relative;z-index:1;min-height:100vh}
+.sidebar{position:fixed;inset:0 auto 0 0;width:258px;background:var(--navy);color:#e8edf6;display:flex;flex-direction:column;z-index:20;overflow-y:auto}
+.brand{padding:25px 21px 20px;border-bottom:1px solid #ffffff18}
+.brand-mark{width:42px;height:42px;border:1px solid #d7ad5799;color:var(--gold2);border-radius:12px;display:grid;place-items:center;font-weight:900;letter-spacing:.04em;margin-bottom:12px}
+.brand h1{font-size:15px;line-height:1.35;margin:0;color:#fff;letter-spacing:.045em}
+.brand p{margin:5px 0 0;color:#aebbd0;font-size:11px}
+.nav-label{padding:19px 20px 7px;color:#8998b0;font-size:9px;letter-spacing:.16em;font-weight:800}
+.nav{padding:0 11px 12px}
+.nav button{display:flex;align-items:center;gap:11px;width:100%;padding:10px 12px;border:0;border-radius:8px;background:transparent;color:#c5cfdd;text-align:left;font-size:12px;margin:2px 0}
+.nav button:hover{background:#ffffff10;color:white}
+.nav button.active{background:#d7ad571e;color:var(--gold2);box-shadow:inset 3px 0 var(--gold)}
+.nav .ico{width:20px;text-align:center;font-size:15px;color:#d6bd88}
+.side-bottom{margin-top:auto;padding:15px 19px;border-top:1px solid #ffffff18;color:#9eabc0;font-size:10px}
+.side-bottom strong{display:block;color:#fff;font-size:11px;margin-bottom:3px}
+.main{margin-left:258px;min-height:100vh}
+.topbar{height:68px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 30px;position:sticky;top:0;z-index:10}
+.crumb{font-size:11px;color:var(--muted)}
+.crumb strong{color:var(--ink)}
+.top-actions{display:flex;align-items:center;gap:9px}
+.status{font-size:10px;color:var(--green);background:#eaf6ef;padding:6px 10px;border-radius:20px}
+.avatar{width:31px;height:31px;border-radius:50%;background:#e8edf5;color:var(--navy);display:grid;place-items:center;font-weight:800;font-size:11px}
+.menu-btn{display:none;border:0;background:none;font-size:21px;color:var(--navy)}
+.content{padding:27px 30px 45px;max-width:1500px;margin:auto}
+.eyebrow{font-size:10px;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:#9b7837}
+.page-head{display:flex;justify-content:space-between;gap:15px;align-items:flex-start;margin-bottom:23px}
+.page-head h2{font-size:25px;line-height:1.2;margin:5px 0 5px;color:var(--navy);letter-spacing:-.035em}
+.page-head p{margin:0;color:var(--muted);font-size:12px}
+.btn{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:7px;padding:9px 13px;font-size:11px;font-weight:700}
+.btn:hover{border-color:#b8c3d3}
+.btn.primary{background:var(--navy);border-color:var(--navy);color:#fff}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:#241d10}
+.btn.danger{color:var(--red)}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+.hero{background:linear-gradient(115deg,#101b32,#1c3155);color:#fff;border-radius:13px;padding:25px 27px;display:flex;justify-content:space-between;align-items:center;gap:20px;position:relative;overflow:hidden;margin-bottom:18px;box-shadow:var(--shadow)}
+.hero:after{content:"";position:absolute;width:270px;height:270px;border:1px solid #d7ad5733;border-radius:50%;right:7%;top:-155px;box-shadow:0 0 0 28px #d7ad5709,0 0 0 58px #d7ad5707}
+.hero h3{font-size:22px;margin:6px 0 7px;letter-spacing:-.025em}
+.hero p{color:#c2ccdb;margin:0;max-width:650px;font-size:12px}
+.hero .eyebrow{color:var(--gold2)}
+.hero-tag{border:1px solid #d7ad5766;color:var(--gold2);padding:9px 12px;border-radius:8px;font-size:10px;white-space:nowrap;z-index:1}
+.grid{display:grid;gap:14px}
+.metrics{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:17px}
+.metric,.panel,.module-card{background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 3px 12px #101b3207}
+.metric{padding:16px}
+.metric-top{display:flex;justify-content:space-between;color:var(--muted);font-size:10px}
+.metric-icon{width:28px;height:28px;border-radius:8px;background:#f5f0e5;color:#99752f;display:grid;place-items:center}
+.metric strong{display:block;font-size:26px;color:var(--navy);margin:8px 0 1px;letter-spacing:-.04em}
+.metric small{color:var(--muted);font-size:10px}
+.two-col{grid-template-columns:1.35fr 1fr}
+.panel{padding:18px;margin-bottom:15px}
+.panel-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;gap:10px}
+.panel-head h3{font-size:13px;margin:0;color:var(--navy)}
+.panel-head span{font-size:10px;color:var(--muted)}
+.quick-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.quick{border:1px solid var(--line);border-radius:8px;padding:13px;background:#fff;text-align:left;color:var(--ink)}
+.quick:hover{border-color:var(--gold);background:#fffdf8}
+.quick b{display:block;font-size:11px;margin:7px 0 2px}
+.quick small{color:var(--muted);font-size:9px}
+.quick i{font-style:normal;color:#9b7837;font-size:18px}
+.list{display:grid;gap:0}
+.list-row{padding:11px 0;border-bottom:1px solid #edf0f4;display:flex;justify-content:space-between;gap:10px;font-size:11px}
+.list-row:last-child{border:0}
+.muted{color:var(--muted)}
+.pill{display:inline-block;padding:3px 7px;border-radius:20px;font-size:9px;background:#edf2f8;color:#52657d}
+.pill.green{background:#eaf6ef;color:var(--green)}
+.pill.gold{background:#faf3e4;color:#96712d}
+.module-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.module-card{padding:17px;cursor:pointer;transition:.15s}
+.module-card:hover{transform:translateY(-2px);border-color:#d6bd88;box-shadow:var(--shadow)}
+.module-card .symbol{font-size:21px;color:#a17d37}
+.module-card h3{font-size:12px;margin:9px 0 4px;color:var(--navy)}
+.module-card p{font-size:10px;color:var(--muted);margin:0}
+.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:8px}
+table{width:100%;border-collapse:collapse;min-width:600px;background:#fff}
+th{text-align:left;background:#f7f9fc;color:#64748b;font-size:9px;letter-spacing:.07em;text-transform:uppercase;padding:11px 12px}
+td{padding:11px 12px;border-top:1px solid #edf0f4;font-size:10px}
+td.empty{text-align:center;padding:28px;color:var(--muted)}
+.search{max-width:260px;border:1px solid var(--line);border-radius:7px;padding:8px 10px;font-size:10px;outline:none}
+.toolbar{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-bottom:12px;flex-wrap:wrap}
+.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.field{display:grid;gap:5px}
+.field.full{grid-column:1/-1}
+.field label{font-size:10px;font-weight:700;color:#4a586c}
+.field input,.field select,.field textarea{width:100%;border:1px solid #dce3ec;border-radius:7px;padding:9px 10px;background:#fff;color:var(--ink);font-size:11px;outline:none}
+.field textarea{min-height:80px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:#b28c45;box-shadow:0 0 0 2px #d7ad5720}
+.notice{padding:12px 14px;border:1px solid #eadcb9;background:#fffbf1;border-radius:8px;color:#6f592b;font-size:10px;margin-bottom:14px}
+.modal-backdrop{position:fixed;inset:0;background:#08132699;z-index:50;display:none;align-items:center;justify-content:center;padding:16px}
+.modal-backdrop.show{display:flex}
+.modal{background:#fff;border-radius:12px;width:min(560px,100%);max-height:90vh;overflow:auto;box-shadow:0 25px 80px #0004}
+.modal-head{padding:17px 20px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.modal-head h3{margin:0;color:var(--navy);font-size:14px}
+.modal-body{padding:20px}
+.modal-foot{padding:14px 20px;border-top:1px solid var(--line);display:flex;justify-content:flex-end;gap:8px}
+.close{border:0;background:none;font-size:20px;color:var(--muted)}
+.empty-state{text-align:center;padding:28px;color:var(--muted);font-size:11px}
+.footer{text-align:center;color:#98a3b3;font-size:9px;padding:20px 0 0}
+.toast{position:fixed;bottom:20px;right:20px;background:#14233e;color:#fff;padding:11px 15px;border-radius:8px;font-size:11px;z-index:80;box-shadow:var(--shadow);display:none}
+.toast.show{display:block}
+.hidden{display:none!important}
+@media(max-width:1050px){.metrics{grid-template-columns:repeat(2,1fr)}.module-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){
+.sidebar{width:clamp(132px,38vw,220px);transform:none;transition:none}
+.main{margin-left:clamp(132px,38vw,220px);min-width:0}
+.menu-btn{display:none}
+.topbar{padding:0 10px;height:58px}
+.content{padding:20px 10px 35px}
+.two-col{grid-template-columns:1fr}
+.hero{padding:15px;align-items:flex-start;flex-direction:column}
+.hero h3{font-size:19px}
+.hero-tag{white-space:normal}
+.page-head h2{font-size:22px}
+.quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:480px){
+.metrics{gap:9px}
+.metric{padding:12px}
+.metric strong{font-size:22px}
+.module-grid{grid-template-columns:1fr}
+.form-grid{grid-template-columns:1fr}
+.field.full{grid-column:auto}
+.status{display:none}
+.quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.page-head{flex-direction:column}
+.top-actions{gap:6px}
+}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar" id="sidebar">
+<div class="brand">
+<div class="brand-mark">PGF</div>
+<h1>POWER OF GOD FIRE CHURCH</h1>
+<p>MAKAO MAKUU CHANIKA · ASKOFU DANKTON</p>
+<p>KITUO KIKUU CHA UONGOZI WA HUDUMA</p>
+</div>
+<div id="navigation"></div>
+<div class="side-bottom">
+<strong>MFUMO WA USIMAMIZI WA HUDUMA</strong>
+Awamu ya kwanza: Makao Makuu Chanika<br>
+Muundo wa matawi mengi umepangwa<br><br>
+Toleo 1.0 · Mfumo wa majaribio wa ndani
+</div>
+</aside>
+<main class="main">
+<header class="topbar">
+<div style="display:flex;align-items:center;gap:12px">
+<button class="menu-btn" onclick="toggleMenu()" aria-label="Fungua menyu">☰</button>
+<div class="crumb">POWER OF GOD FIRE CHURCH / <strong id="crumb">KITUO KIKUU CHA UONGOZI</strong></div>
+</div>
+<div class="top-actions">
+<span class="status">● MFUMO WA NDANI</span>
+<div class="avatar">PG</div>
+</div>
+</header>
+<div class="content" id="view"></div>
+</main>
+</div>
+
+<div class="modal-backdrop" id="modalBackdrop" onclick="backdropClose(event)">
+<section class="modal">
+<div class="modal-head">
+<h3 id="modalTitle">Rekodi mpya</h3>
+<button class="close" onclick="closeModal()">×</button>
+</div>
+<form id="recordForm">
+<div class="modal-body" id="modalBody"></div>
+<div class="modal-foot">
+<button type="button" class="btn" onclick="closeModal()">Ghairi</button>
+<button class="btn primary" type="submit">Hifadhi rekodi</button>
+</div>
+</form>
+</section>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+'use strict';
+
+const STORE='pgfc_chanika_ministry_sw_v1';
+
+const groups=[
+{label:'UONGOZI MKUU',items:[
+['dashboard','⌂','Kituo Kikuu cha Uongozi'],
+['bishop','♔','Ofisi ya Askofu'],
+['pulpit','▤','Mfumo wa Mimbari']
+]},
+{label:'UTAWALA WA KANISA',items:[
+['leadership','♙','Uongozi na Utawala'],
+['members','♧','Daftari la Waumini'],
+['families','⌂','Familia na Uhamisho'],
+['attendance','✓','Mahudhurio'],
+['ordinances','✧','Ubatizo na Ndoa'],
+['children','♧','Uwasilishaji wa Watoto']
+]},
+{label:'HUDUMA NA MAISHA YA KIROHO',items:[
+['weekly','▤','Ratiba ya Wiki · Jumatatu–Jumapili'],
+['departments','▦','Idara na Huduma'],
+['prayer','✧','Maombi na Maombezi'],
+['fasting','◷','Kufunga na Kujitakasa'],
+['mountain','⌃','Mlima wa Maombi'],
+['pastoral','♡','Huduma ya Kichungaji'],
+['discipleship','✦','Uanafunzi']
+]},
+{label:'UTUME NA SHUGHULI',items:[
+['evangelism','◎','Uinjilisti na Misheni'],
+['projects','◇','Miradi ya Kanisa'],
+['finance','◈','Fedha na Ahadi za Michango'],
+['hr','♙','Rasilimali Watu'],
+['operations','⚙','Shughuli za Uendeshaji'],
+['reports','▥','Ripoti na Uchambuzi'],
+['virtual','▣','Ushiriki wa Mtandaoni'],
+['tasks','☑','Majukumu na Ugawaji wa Kazi']
+]},
+{label:'USIMAMIZI NA UWAJIBIKAJI',items:[
+['audit','⌕','Ukaguzi na Kumbukumbu'],
+['settings','⚙','Mipangilio na Takwimu']
+]}
+];
+
+const descriptions={
+weekly:'Ratiba ya huduma za kanisa kwa siku saba, ikijumuisha ibada za kila wiki na mikutano maalumu.',
+bishop:'Usimamizi wa juu wa kanisa, mwelekeo wa kimkakati na taarifa za siri za uongozi.',
+pulpit:'Eneo maalumu la maandalizi ya ibada na mahubiri kwa viongozi wa huduma walioidhinishwa.',
+leadership:'Muundo wa uongozi wa kanisa, uteuzi wa viongozi na majukumu yaliyokasimiwa.',
+members:'Daftari kuu la waumini na kumbukumbu za hali ya uanachama.',
+families:'Mahusiano ya familia, kumbukumbu za kaya na uhamisho kati ya makusanyiko.',
+attendance:'Daftari la mahudhurio ya ibada, mikutano na shughuli za huduma.',
+ordinances:'Kumbukumbu za ubatizo, ndoa na taratibu nyingine za kanisa zilizoidhinishwa.',
+children:'Kumbukumbu za uwasilishaji wa watoto na ufuatiliaji unaohusiana na huduma ya kichungaji.',
+departments:'Muundo wa idara, timu za huduma, viongozi na shughuli.',
+prayer:'Maombi, ugawaji wa majukumu ya maombezi na ufuatiliaji kwa kuzingatia udhibiti wa upatikanaji.',
+fasting:'Programu za kufunga, vipindi vya kujitakasa na kumbukumbu za ushiriki.',
+mountain:'Ratiba za Mlima wa Maombi, mikutano, timu na mahudhurio.',
+pastoral:'Kumbukumbu za usaidizi wa kichungaji zenye udhibiti maalumu wa upatikanaji.',
+discipleship:'Programu za uanafunzi, madarasa, walezi na maendeleo ya washiriki.',
+evangelism:'Uinjilisti, misheni, timu za uinjilisti na shughuli za uwandani.',
+projects:'Miradi ya maendeleo ya kanisa, hatua za utekelezaji, bajeti na uwajibikaji.',
+finance:'Mapato, matumizi, ahadi za michango na uwajibikaji wa kifedha.',
+hr:'Watumishi, wajitolea, nafasi, majukumu ya huduma na kumbukumbu za watumishi.',
+operations:'Miundombinu, vifaa, uratibu wa huduma na majukumu ya uendeshaji.',
+reports:'Muhtasari na ripoti za kiutendaji zinazotokana na kumbukumbu zilizoingizwa katika mfumo huu.',
+audit:'Kumbukumbu za shughuli za kiutawala na uwajibikaji wa rekodi.',
+settings:'Usimamizi wa takwimu za ndani, nakala rudufu na mipangilio ya programu.',
+virtual:'Ushiriki wa huduma kwa njia ya mtandao na uratibu wa mikutano ya mtandaoni.'
+};
+
+let db=loadDB(),active='dashboard',formType='';
+
+function loadDB(){
+try{return JSON.parse(localStorage.getItem(STORE))||{records:{},audit:[]}}
+catch(e){return{records:{},audit:[]}}
+}
+
+function saveDB(){localStorage.setItem(STORE,JSON.stringify(db))}
+function records(k){return db.records[k]||[]}
+
+function makeLeadershipId(){
+let id;
+do{
+id='LDR-'+Date.now()+'-'+Math.random().toString(36).slice(2,8).toUpperCase();
+}while(records('leadership').some(r=>r._id===id));
+return id;
+}
+
+function ensureLeadershipIds(){
+let changed=false;
+records('leadership').forEach(r=>{
+if(!r._id){r._id=makeLeadershipId();changed=true;}
+});
+if(changed)saveDB();
+}
+
+function log(action,detail){
+db.audit.unshift({action,detail,at:new Date().toISOString()});
+db.audit=db.audit.slice(0,300);
+saveDB();
+}
+
+function esc(s){
+return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
+}
+
+function toggleMenu(){document.getElementById('sidebar').classList.toggle('open')}
+
+function toast(msg){
+let t=document.getElementById('toast');
+t.textContent=msg;
+t.classList.add('show');
+setTimeout(()=>t.classList.remove('show'),2600);
+}
+
+function navBuild(){
+document.getElementById('navigation').innerHTML=groups.map(g=>
+`<div class="nav-label">${g.label}</div><nav class="nav">${
+g.items.map(([id,ico,label])=>
+`<button data-page="${id}" class="${active===id?'active':''}" onclick="go('${id}')"><span class="ico">${ico}</span>${label}</button>`
+).join('')
+}</nav>`).join('');
+}
+
+function go(id){
+active=id;
+navBuild();
+document.getElementById('sidebar').classList.remove('open');
+document.getElementById('crumb').textContent=(groups.flatMap(g=>g.items).find(x=>x[0]===id)?.[2]||id).toUpperCase();
+render();
+}
+
+function pageHead(title,sub,action=''){
+return `<div class="page-head"><div><div class="eyebrow">Makao Makuu Chanika · Utawala wa Huduma</div><h2>${title}</h2><p>${sub||descriptions[active]||''}</p></div>${action}</div>`;
+}
+
+function metric(label,value,detail,ico){
+return `<div class="metric"><div class="metric-top"><span>${label}</span><span class="metric-icon">${ico}</span></div><strong>${value}</strong><small>${detail}</small></div>`;
+}
+
+function dashboard(){
+let m=records('members').length,f=records('finance').length,p=records('prayer').length,a=records('attendance').length;
+return `${pageHead('Kituo Kikuu cha Uongozi wa Huduma','Muhtasari wa kati wa utawala wa Kanisa la Power of God Fire Church.')}
+<section class="hero">
+<div>
+<div class="eyebrow">POWER OF GOD FIRE CHURCH · ASKOFU DANKTON</div>
+<h3>Uongozi wa kanisa na usimamizi wa huduma</h3>
+<p>Jukwaa la pamoja la kiutawala kwa ajili ya usimamizi wa waumini, maisha ya kiroho, huduma ya kichungaji, fedha, misheni na usimamizi wa taasisi, likianzia Makao Makuu Chanika.</p>
+</div>
+<div class="hero-tag">MAKAO MAKUU CHANIKA<br>MSINGI WA MFUMO · TOLEO 1.0</div>
+</section>
+<div class="grid metrics">
+${metric('WAUMINI WALIOSAJILIWA',m,'Rekodi zilizoingizwa kwenye kivinjari hiki','♧')}
+${metric('REKODI ZA MAHUDHURIO',a,'Daftari za ibada zilizohifadhiwa','✓')}
+${metric('REKODI ZA MAOMBI',p,'Inashauriwa kudhibiti upatikanaji','✧')}
+${metric('TAARIFA ZA FEDHA',f,'Rekodi za mapato na matumizi','◈')}
+</div>
+<div class="grid two-col">
+<section class="panel">
+<div class="panel-head"><h3>Sehemu za kazi za kiutawala</h3><span>Ufikiaji wa haraka</span></div>
+<div class="grid quick-grid">
+${[['weekly','▤','Ratiba ya Wiki','Ratiba ya huduma Jumatatu–Jumapili'],['members','♧','Daftari la Waumini','Kumbukumbu za waumini'],['prayer','✧','Maombi na Maombezi','Uratibu wa maombi'],['mountain','⌃','Mlima wa Maombi','Mikutano na timu'],['pastoral','♡','Huduma ya Kichungaji','Huduma yenye upatikanaji maalumu'],['finance','◈','Fedha na Ahadi','Kumbukumbu za fedha'],['reports','▥','Ripoti na Uchambuzi','Muhtasari wa shughuli']].map(x=>`<button class="quick" onclick="go('${x[0]}')"><i>${x[1]}</i><b>${x[2]}</b><small>${x[3]}</small></button>`).join('')}
+</div>
+</section>
+<section class="panel">
+<div class="panel-head"><h3>Shughuli za hivi karibuni za kiutawala</h3><span>Rejesta ya ndani ya ukaguzi</span></div>
+${db.audit.length?`<div class="list">${db.audit.slice(0,7).map(x=>`<div class="list-row"><span><b>${esc(x.action)}</b><br><span class="muted">${esc(x.detail)}</span></span><span class="muted">${new Date(x.at).toLocaleDateString('sw-TZ')}</span></div>`).join('')}</div>`:`<div class="empty-state">Bado hakuna shughuli iliyorekodiwa.</div>`}
+</section>
+</div>
+<div class="notice">Taarifa kuhusu mfumo: Toleo hili huhifadhi takwimu katika kivinjari hiki pekee. Bado halina uthibitishaji wa watumiaji, hifadhi ya seva, usimbaji fiche wa kumbukumbu za kichungaji, usawazishaji wa vifaa vingi au udhibiti wa upatikanaji wa kiwango cha uzalishaji. Usiingize taarifa nyeti za kichungaji au binafsi.</div>`;
+}
+
+const configs={
+weekly:{title:'Ratiba ya Wiki · Jumatatu hadi Jumapili',desc:'Tengeneza ratiba rasmi ya wiki ya kanisa. Muda au shughuli hazijawekewa maamuzi ya awali; ingiza ratiba iliyoidhinishwa.',fields:[
+['day','Siku ya wiki','select',['Jumatatu','Jumanne','Jumatano','Alhamisi','Ijumaa','Jumamosi','Jumapili'],true],
+['session','Kipindi / shughuli','text',true],
+['category','Aina ya kipindi','select',['Ibada kuu','Mkutano wa maombi','Kufunga na kujitakasa','Mafundisho ya Biblia','Maombezi','Huduma ya vijana','Huduma ya watoto','Mkutano wa idara','Mkutano wa uongozi','Uinjilisti / huduma ya nje','Mlima wa Maombi','Nyingine']],
+['startTime','Muda wa kuanza','time',true],
+['endTime','Muda wa kumaliza','time'],
+['venue','Mahali / eneo','text'],
+['leader','Kiongozi / idara inayowajibika','text'],
+['scheduleType','Aina ya ratiba','select',['Ratiba ya kila wiki','Kipindi cha tarehe maalumu']],
+['sessionDate','Tarehe (kwa kipindi cha tarehe maalumu)','date'],
+['status','Hali','select',['Imepangwa','Imethibitishwa','Imefutwa']],
+['notes','Maelekezo ya ziada','textarea']
+],cols:['day','startTime','session','venue','leader','scheduleType','status']},
+
+members:{title:'Daftari la Waumini',desc:'Sajili na simamia kumbukumbu za msingi za waumini.',fields:[
+['name','Jina kamili','text',true],['phone','Namba ya simu','tel'],['email','Barua pepe','email'],
+['gender','Jinsia','select',['Haijabainishwa','Mwanamke','Mwanaume']],
+['congregation','Kusanyiko / tawi','text'],['memberSince','Tarehe ya kujiunga','date'],
+['status','Hali ya uanachama','select',['Mwanachama hai','Mwanachama mpya','Amehamishwa','Hatumiki']]
+],cols:['name','phone','congregation','status']},
+
+families:{title:'Familia na Uhamisho',fields:[
+['family','Jina la familia / kaya','text',true],['contact','Mawasiliano ya mhusika mkuu','text'],
+['origin','Kusanyiko alikotoka','text'],['destination','Kusanyiko analopokelewa','text'],
+['transferDate','Tarehe ya uhamisho','date'],['notes','Maelezo ya kiutawala','textarea']
+],cols:['family','contact','origin','destination']},
+
+attendance:{title:'Daftari la Mahudhurio',fields:[
+['event','Ibada / mkutano','text',true],['date','Tarehe','date',true],
+['congregation','Kusanyiko','text'],['men','Wanaume waliohudhuria','number'],
+['women','Wanawake waliohudhuria','number'],['children','Watoto waliohudhuria','number'],
+['total','Jumla ya waliohudhuria','number'],['recordedBy','Aliyeandika taarifa','text']
+],cols:['event','date','congregation','total']},
+
+ordinances:{title:'Ubatizo na Ndoa',fields:[
+['type','Aina ya kumbukumbu','select',['Ubatizo','Ndoa']],
+['person','Jina la mwanachama / mshiriki','text',true],['date','Tarehe','date'],
+['minister','Mchungaji aliyeongoza','text'],['venue','Mahali','text'],
+['reference','Namba ya kumbukumbu','text']
+],cols:['type','person','date','minister']},
+
+children:{title:'Uwasilishaji wa Watoto',fields:[
+['child','Jina kamili la mtoto','text',true],['guardian','Mzazi / mlezi','text'],
+['date','Tarehe ya uwasilishaji','date'],['minister','Mchungaji','text'],
+['reference','Namba ya kumbukumbu','text']
+],cols:['child','guardian','date','minister']},
+
+departments:{title:'Idara na Huduma',fields:[
+['name','Jina la idara / huduma','text',true],['leader','Kiongozi','text'],
+['phone','Mawasiliano','tel'],['meeting','Ratiba ya mikutano','text'],
+['status','Hali','select',['Inafanya kazi','Haifanyi kazi','Katika maandalizi']]
+],cols:['name','leader','meeting','status']},
+
+prayer:{title:'Maombi na Maombezi',desc:'Uratibu wa maombi. Maombi nyeti yanahitaji usimamizi maalumu wa kichungaji na hayapaswi kuingizwa katika mfumo huu wa majaribio.',fields:[
+['category','Aina ya maombi','select',['Maombezi ya jumla','Huduma za kanisa','Jamii','Misheni','Nyingine']],
+['request','Kichwa kifupi cha ombi lisilo nyeti','text',true],
+['assigned','Timu / kiongozi wa maombezi','text'],
+['date','Tarehe ya kupokelewa','date'],['followup','Tarehe ya ufuatiliaji','date'],
+['status','Hali','select',['Yamepokelewa','Yamekabidhiwa','Katika maombi','Ufuatiliaji unahitajika','Yamefungwa']]
+],cols:['category','request','assigned','status']},
+
+fasting:{title:'Kufunga na Kujitakasa',fields:[
+['programme','Jina la programu','text',true],['start','Tarehe ya kuanza','date'],
+['end','Tarehe ya kumaliza','date'],['lead','Kiongozi mratibu','text'],
+['schedule','Ratiba / muda','text'],
+['status','Hali','select',['Imepangwa','Inaendelea','Imekamilika']]
+],cols:['programme','start','end','lead','status']},
+
+mountain:{title:'Mlima wa Maombi',fields:[
+['session','Kipindi / mkutano','text',true],['date','Tarehe ya kipindi','date'],
+['time','Muda','text'],['team','Timu inayowajibika','text'],
+['leader','Kiongozi wa kipindi','text'],['participants','Idadi ya waliohudhuria','number'],
+['notes','Maelezo ya kiutendaji','textarea']
+],cols:['session','date','time','leader','participants']},
+
+pastoral:{title:'Huduma ya Kichungaji',desc:'Kumbukumbu za siri za kichungaji zinahitaji miundombinu salama na udhibiti wa upatikanaji kulingana na majukumu. Mfumo huu wa majaribio haujaidhinishwa kwa taarifa nyeti za kesi.',fields:[
+['reference','Namba ya kumbukumbu ya kesi pekee','text',true],
+['category','Aina ya msaada','select',['Ombi la kutembelewa','Ufuatiliaji wa jumla','Msaada wa familia','Msaada wa msiba','Rufaa','Nyingine']],
+['assigned','Kiongozi wa kichungaji aliyeidhinishwa','text'],
+['date','Tarehe ya kufunguliwa','date'],
+['status','Hali','select',['Wazi','Ufuatiliaji','Imeelekezwa sehemu nyingine','Imefungwa']]
+],cols:['reference','category','assigned','date','status']},
+
+discipleship:{title:'Uanafunzi',fields:[
+['programme','Programu / darasa','text',true],['mentor','Mlezi / mwezeshaji','text'],
+['participant','Mshiriki / kikundi','text'],['start','Tarehe ya kuanza','date'],
+['progress','Hali ya maendeleo','select',['Amesajiliwa','Inaendelea','Imekamilika','Imesitishwa']]
+],cols:['programme','mentor','participant','progress']},
+
+evangelism:{title:'Uinjilisti na Misheni',fields:[
+['activity','Shughuli ya uinjilisti / misheni','text',true],['location','Mahali','text'],
+['date','Tarehe','date'],['lead','Kiongozi wa timu','text'],
+['team','Timu','text'],['outcome','Muhtasari wa matokeo','textarea']
+],cols:['activity','location','date','lead']},
+
+projects:{title:'Miradi ya Kanisa',fields:[
+['project','Jina la mradi','text',true],['lead','Kiongozi wa mradi','text'],
+['start','Tarehe ya kuanza','date'],['target','Tarehe lengwa','date'],
+['budget','Bajeti iliyoidhinishwa (TZS)','number'],
+['status','Hali','select',['Umependekezwa','Umeidhinishwa','Unaendelea','Umesitishwa','Umekamilika']]
+],cols:['project','lead','target','budget','status']},
+
+finance:{title:'Fedha na Ahadi za Michango',fields:[
+['type','Aina ya muamala','select',['Mapato','Matumizi','Ahadi ya mchango','Malipo ya ahadi']],
+['category','Kategoria','text',true],['amount','Kiasi (TZS)','number',true],
+['date','Tarehe ya muamala','date',true],['reference','Risiti / namba ya kumbukumbu','text'],
+['description','Maelezo','text'],['recordedBy','Aliyeingiza taarifa','text']
+],cols:['type','category','amount','date','reference']},
+
+hr:{title:'Rasilimali Watu',fields:[
+['name','Jina la mtumishi / msaidizi wa kujitolea','text',true],
+['role','Wadhifa / nafasi','text'],['department','Idara','text'],
+['phone','Namba ya simu','tel'],
+['engagement','Aina ya utumishi','select',['Mtumishi','Msaidizi wa kujitolea','Kiongozi wa huduma']],
+['status','Hali','select',['Anafanya kazi','Likizo','Hafanyi kazi']]
+],cols:['name','role','department','engagement','status']},
+
+operations:{title:'Shughuli za Uendeshaji',fields:[
+['task','Jukumu la kiutendaji','text',true],['area','Eneo / jengo','text'],
+['assigned','Aliyekabidhiwa','text'],['due','Tarehe ya mwisho','date'],
+['priority','Kipaumbele','select',['Cha chini','Cha kawaida','Cha juu','Cha dharura']],
+['status','Hali','select',['Linasubiri','Linaendelea','Limekamilika']]
+],cols:['task','area','assigned','due','status']},
+
+leadership:{title:'Uongozi na Utawala',fields:[
+['name','Jina la kiongozi','text',true],['position','Wadhifa / ofisi','text'],
+['officeType','Kategoria ya uongozi','select',['Askofu Mkuu / Askofu Kiongozi','Ofisi ya Kichungaji']],
+['scope','Eneo la wajibu','select',['Uongozi Mkuu wa Kanisa','Utawala wa Kanisa','Huduma na Maisha ya Kiroho','Maombi na Maombezi','Mlima wa Maombi','Uinjilisti na Misheni','Uanafunzi','Huduma ya Kichungaji','Idara na Huduma','Miradi ya Kanisa','Fedha na Ahadi za Michango','Uanachama na Huduma kwa Makusanyiko','Shughuli za Uendeshaji','Nyingine']],
+['reportsTo','Anaripoti kwa / mamlaka ya usimamizi','text'],
+['start','Tarehe ya uteuzi','date'],
+['status','Hali','select',['Yuko madarakani','Amemaliza muda','Kaimu']]
+],cols:['name','position','officeType','scope','reportsTo','status']}
+};
+
+function addButton(id){
+return `<button class="btn primary" onclick="openForm('${id}')">＋ Ongeza rekodi</button>`;
+}
+
+function fieldHTML(f){
+let [id,label,type,extra]=f,required=extra===true;
+if(type==='select'){
+let opts=Array.isArray(extra)?extra:[];
+return `<div class="field"><label>${label}${required?' *':''}</label><select name="${id}" ${required?'required':''}>${opts.map(o=>`<option>${esc(o)}</option>`).join('')}</select></div>`;
+}
+if(type==='textarea')return `<div class="field full"><label>${label}</label><textarea name="${id}"></textarea></div>`;
+return `<div class="field"><label>${label}${required?' *':''}</label><input name="${id}" type="${type}" ${required?'required':''} ${type==='number'?'min="0"':''}></div>`;
+}
+
+function tableHTML(id,cfg){
+let rows=records(id);
+return `<div class="toolbar"><input class="search" placeholder="Tafuta kumbukumbu…" oninput="filterTable(this)"><span class="muted" style="font-size:10px">${rows.length} rekodi</span></div>
+<div class="table-wrap"><table><thead><tr>${cfg.cols.map(c=>`<th>${esc(c.replace(/[A-Z]/g,m=>' '+m).toUpperCase())}</th>`).join('')}<th>Kitendo</th></tr></thead><tbody>
+${rows.length?rows.map((r,i)=>`<tr>${cfg.cols.map(c=>`<td>${esc(r[c]||'—')}</td>`).join('')}<td><button class="btn danger" style="padding:4px 7px" onclick="deleteRecord('${id}',${i})">Futa</button></td></tr>`).join(''):`<tr><td class="empty" colspan="${cfg.cols.length+1}">Bado hakuna rekodi zilizoingizwa. Tumia “Ongeza rekodi” kuanza.</td></tr>`}
+</tbody></table></div>`;
+}
+
+function registry(id){
+let c=configs[id];
+return `${pageHead(c.title,c.desc||descriptions[id],addButton(id))}
+<section class="panel">${tableHTML(id,c)}</section>
+${id==='pastoral'||id==='prayer'?'<div class="notice">Tahadhari ya usiri: Mfumo huu wa ndani hauna watumiaji waliothibitishwa wala udhibiti wa upatikanaji unaotekelezeka. Hifadhi taarifa za rejea pekee; usiingize majina, uchunguzi wa magonjwa, maelezo ya kesi, kumbukumbu za ushauri nasaha au taarifa nyeti za maombi zinazoweza kumtambulisha mtu.</div>':''}`;
+}
+
+function modulePage(id){
+let label=groups.flatMap(g=>g.items).find(x=>x[0]===id)?.[2]||id;
+return `${pageHead(label,descriptions[id]||'Sehemu ya kazi ya usimamizi wa huduma.')}
+<div class="grid module-grid">${Object.entries(descriptions).filter(([k])=>k!==id).slice(0,6).map(([k,d])=>{
+let l=groups.flatMap(g=>g.items).find(x=>x[0]===k)?.[2]||k;
+return `<div class="module-card" onclick="go('${k}')"><div class="symbol">◇</div><h3>${l}</h3><p>${d}</p></div>`;
+}).join('')}</div>
+<div class="notice" style="margin-top:16px">Sehemu hii imeanzishwa katika menyu na muundo wa programu. Taratibu zake za kina za kiutendaji zitaongezwa katika matoleo yajayo kwa hatua zinazodhibitiwa.</div>`;
+}
+
+function weeklyPage(){
+const days=['Jumatatu','Jumanne','Jumatano','Alhamisi','Ijumaa','Jumamosi','Jumapili'];
+const entries=records('weekly');
+const action=addButton('weekly');
+return `${pageHead('Ratiba ya Wiki · Jumatatu hadi Jumapili','Ratiba ya huduma za siku saba. Ongeza shughuli na muda ulioidhinishwa na uongozi wa kanisa pekee.',action)}
+<div class="notice">Hii ni ratiba ya wiki inayoweza kusanidiwa. Ratiba imeachwa wazi hadi kanisa lithibitishe programu zake za kawaida. Vipindi vya kila wiki na vipindi vya tarehe maalumu vinaweza kurekodiwa.</div>
+<div class="grid module-grid">${days.map(day=>{
+const list=entries.filter(x=>x.day===day&&x.status!=='Imefutwa').sort((a,b)=>(a.startTime||'').localeCompare(b.startTime||''));
+return `<section class="panel" style="margin:0"><div class="panel-head"><h3>${day}</h3><span>${list.length} vipindi</span></div>
+${list.length?`<div class="list">${list.map(x=>`<div class="list-row"><span><b>${esc(x.startTime||'Muda haujaamuliwa')}${x.endTime?'–'+esc(x.endTime):''} · ${esc(x.session)}</b><br><span class="muted">${esc(x.venue||'Mahali hapajathibitishwa')} · ${esc(x.leader||'Kiongozi hajathibitishwa')}</span><br><span class="pill">${esc(x.scheduleType||'Ratiba ya kila wiki')}</span></span><span class="pill ${x.status==='Imethibitishwa'?'green':'gold'}">${esc(x.status||'Imepangwa')}</span></div>`).join('')}</div>`:'<div class="empty-state">Hakuna kipindi kilichopangwa.</div>'}
+</section>`;
+}).join('')}</div>
+<section class="panel" style="margin-top:15px"><div class="panel-head"><h3>Vipindi vyote vilivyopangwa</h3><span>${entries.length} rekodi</span></div>${tableHTML('weekly',configs.weekly)}</section>`;
+}
+
+function reports(){
+let total=Object.values(db.records).reduce((n,a)=>n+a.length,0);
+return `${pageHead('Ripoti na Uchambuzi','Muhtasari unaonyesha rekodi zilizoingizwa katika kivinjari hiki pekee.')}
+<div class="grid metrics">
+${metric('JUMLA YA REKODI',total,'Katika madaftari yote','▥')}
+${metric('WAUMINI',records('members').length,'Daftari la waumini','♧')}
+${metric('MIRADI',records('projects').length,'Daftari la miradi','◇')}
+${metric('MATUKIO YA UKAGUZI',db.audit.length,'Shughuli za ndani','⌕')}
+</div>
+<section class="panel"><div class="panel-head"><h3>Muhtasari wa madaftari</h3><button class="btn" onclick="exportData()">Hamisha takwimu</button></div>
+<div class="list">${Object.entries(db.records).map(([k,v])=>`<div class="list-row"><span>${esc(configs[k]?.title||k)}</span><b>${v.length}</b></div>`).join('')||'<div class="empty-state">Hakuna rekodi zilizopo.</div>'}</div></section>`;
+}
+
+function settings(){
+return `${pageHead('Mipangilio na Takwimu','Mipangilio ya mfumo wa ndani na uhamishaji wa takwimu.')}
+<div class="notice">Takwimu zinahifadhiwa katika kivinjari hiki kwa kutumia localStorage. Kufuta takwimu za kivinjari kunaweza kuondoa rekodi kabisa. Hamisha nakala rudufu mara kwa mara. Huu si mfumo wa usalama au nakala rudufu wa kiwango cha uzalishaji.</div>
+<section class="panel"><div class="panel-head"><h3>Usimamizi wa takwimu</h3></div>
+<div class="actions">
+<button class="btn primary" onclick="exportData()">Hamisha nakala rudufu ya JSON</button>
+<label class="btn" for="importFile">Ingiza nakala rudufu ya JSON</label>
+<input class="hidden" id="importFile" type="file" accept="application/json" onchange="importData(event)">
+<button class="btn danger" onclick="clearData()">Futa rekodi za ndani</button>
+</div></section>
+<section class="panel"><div class="panel-head"><h3>Hali ya mfumo na utawala</h3></div>
+<div class="list">${[
+['Utambulisho wa programu','Power of God Fire Church — Chanika'],
+['Askofu Kiongozi','Askofu Dankton'],
+['Toleo','Mfumo wa msingi wa majaribio 1.0'],
+['Hifadhi ya takwimu','localStorage ya kivinjari'],
+['Uthibitishaji wa watumiaji','Bado haujatekelezwa'],
+['Udhibiti wa upatikanaji kulingana na majukumu','Bado haujatekelezwa'],
+['Hifadhidata kuu','Haijaunganishwa'],
+['Usawazishaji wa matawi','Bado haujatekelezwa'],
+['Usiri wa taarifa za kichungaji','Sharti la sera; udhibiti wa kiufundi bado unasubiri'],
+['Maudhui ya Biblia','Chanzo chenye leseni kinahitajika kabla ya kuunganishwa']
+].map(x=>`<div class="list-row"><span>${x[0]}</span><b>${x[1]}</b></div>`).join('')}</div>
+</section>`;
+}
+
+function audit(){
+return `${pageHead('Ukaguzi na Kumbukumbu','Rekodi ya ndani ya shughuli zilizofanyika katika kivinjari hiki.')}
+<section class="panel">${db.audit.length?`<div class="list">${db.audit.map(x=>`<div class="list-row"><span><b>${esc(x.action)}</b><br><span class="muted">${esc(x.detail)}</span></span><span class="muted">${new Date(x.at).toLocaleString('sw-TZ')}</span></div>`).join('')}</div>`:'<div class="empty-state">Hakuna matukio ya ukaguzi yaliyorekodiwa.</div>'}</section>`;
+}
+
+function render(){
+
+if(active==='virtual'){
+
+if(!db.records.virtual)db.records.virtual=[];
+
+const meetings=db.records.virtual;
+const now=new Date();
+const upcoming=meetings.filter(m=>new Date(m.date+'T'+m.time)>=now);
+const platforms=['Zoom','Google Meet','Microsoft Teams'];
+
+const platformColors={
+'Zoom':'#3266a8',
+'Google Meet':'#18794e',
+'Microsoft Teams':'#6264a7'
+};
+
+window.vpDelete=function(id){
+if(!confirm('Futa rekodi hii ya mkutano?'))return;
+db.records.virtual=db.records.virtual.filter(m=>m.id!==id);
+log('Mkutano umefutwa','Ushiriki wa Mtandaoni');
+render();
+toast('Rekodi ya mkutano imefutwa.');
+};
+
+window.vpJoin=function(id){
+const m=db.records.virtual.find(x=>x.id===id);
+if(!m)return;
+try{
+const u=new URL(m.link);
+if(u.protocol!=='https:')throw Error('Invalid link');
+window.open(u.href,'_blank','noopener,noreferrer');
+log('Kiungo cha mkutano kimefunguliwa',m.title+' · '+m.platform);
+}catch(e){
+toast('Kiungo cha mkutano si sahihi.');
+}
+};
+
+const rows=meetings.slice().sort((a,b)=>(a.date+'T'+a.time).localeCompare(b.date+'T'+b.time));
+
+const cards=platforms.map(p=>`
+<div class="metric">
+<div class="metric-top"><span>${p}</span><span class="metric-icon">▣</span></div>
+<strong>${meetings.filter(m=>m.platform===p).length}</strong>
+<small>Mikutano iliyosajiliwa</small>
+</div>`).join('');
+
+const table=rows.length?`
+<div class="table-wrap"><table>
+<thead><tr><th>Mkutano</th><th>Jukwaa</th><th>Tarehe</th><th>Muda</th><th>Mratibu</th><th>Hali</th><th>Vitendo</th></tr></thead>
+<tbody>${rows.map(m=>{
+const started=new Date(m.date+'T'+m.time);
+const status=started>=now?'Umepangwa':'Uliopita';
+return `<tr>
+<td><b>${esc(m.title)}</b></td><td>${esc(m.platform)}</td>
+<td>${esc(m.date)}</td><td>${esc(m.time)}</td>
+<td>${esc(m.organiser||'—')}</td>
+<td><span class="pill ${status==='Umepangwa'?'green':'gold'}">${status}</span></td>
+<td><div class="actions">
+<button class="btn primary" onclick="vpJoin('${m.id}')">Jiunge na Mkutano</button>
+<button class="btn danger" onclick="vpDelete('${m.id}')">Futa</button>
+</div></td>
+</tr>`;
+}).join('')}</tbody></table></div>`
+:`<div class="empty-state">Hakuna mikutano ya mtandaoni iliyosajiliwa. Tumia fomu hapo juu kupanga mkutano wa kwanza.</div>`;
+
+document.getElementById('view').innerHTML=`
+${pageHead('Ushiriki wa Mtandaoni','Panga, simamia na jiunge na mikutano ya kanisa kupitia majukwaa ya nje ya mikutano ya video.')}
+<section class="hero">
+<div>
+<div class="eyebrow">POWER OF GOD FIRE CHURCH</div>
+<h3>Ushiriki wa Huduma kwa Njia ya Mtandao</h3>
+<p>Ratibu mikutano ya mtandaoni, vikao vya uongozi, vipindi vya maombi na mikusanyiko ya huduma kwa kutumia Zoom, Google Meet au Microsoft Teams.</p>
+</div>
+<div class="hero-tag">MUUNGANISHO WA MIKUTANO YA NJE<br>USHIRIKI WA MTANDAONI · AWAMU YA 1</div>
+</section>
+
+<div class="grid metrics" style="grid-template-columns:repeat(4,minmax(0,1fr))">
+${metric('MIKUTANO YOTE',meetings.length,'Vipindi vilivyosajiliwa','▣')}
+${metric('IJAYO',upcoming.length,'Vipindi vilivyopangwa baadaye','◷')}
+${metric('MIKUTANO ILIYOPITA',meetings.length-upcoming.length,'Vipindi vya awali','✓')}
+${metric('MAJUKWAA',3,'Watoa huduma wanaotumika','◎')}
+</div>
+
+<div class="grid metrics" style="grid-template-columns:repeat(3,minmax(0,1fr))">${cards}</div>
+
+<section class="panel">
+<div class="panel-head"><h3>Sajili na Panga Mkutano</h3><span>Mkutano mpya</span></div>
+<div class="notice">Chagua jukwaa la mkutano, ingiza kiungo chake cha mkutano kilichotengenezwa na mtoa huduma na bainisha tarehe na muda ulioidhinishwa. Mfumo wa kanisa unasimamia rekodi ya mkutano lakini hauendeshi mkutano wa video.</div>
+
+<form id="vpMeetingForm">
+<div class="form-grid">
+<div class="field"><label>Kichwa cha mkutano *</label><input name="title" required maxlength="120" placeholder="Mfano: Mkutano wa Uongozi wa Kanisa"></div>
+<div class="field"><label>Jukwaa la mkutano *</label><select name="platform" required>${platforms.map(p=>`<option value="${p}">${p}</option>`).join('')}</select></div>
+<div class="field full"><label>Kiungo cha mkutano wa nje *</label><input name="link" type="url" required placeholder="https://..."><small class="muted">Bandika anwani ya mwaliko wa mkutano iliyotengenezwa na mtoa huduma aliyechaguliwa.</small></div>
+<div class="field"><label>Tarehe ya mkutano *</label><input name="date" type="date" required min="${now.toLocaleDateString('en-CA')}"></div>
+<div class="field"><label>Muda wa mkutano *</label><input name="time" type="time" required></div>
+<div class="field"><label>Mratibu / kiongozi anayewajibika</label><input name="organiser" maxlength="100" placeholder="Jina au ofisi ya huduma"></div>
+<div class="field"><label>Aina ya mkutano</label><select name="category">
+<option>Mkutano wa uongozi</option>
+<option>Mkutano wa kichungaji</option>
+<option>Maombi na maombezi</option>
+<option>Mkutano wa idara</option>
+<option>Mafunzo ya huduma</option>
+<option>Mkutano wa kiutawala</option>
+<option>Nyingine</option>
+</select></div>
+<div class="field full"><label>Maelezo / maelekezo ya mkutano</label><textarea name="notes" maxlength="1000" placeholder="Ingiza taarifa muhimu za mkutano na maelekezo ya ushiriki."></textarea></div>
+</div>
+<div class="actions" style="margin-top:16px">
+<button class="btn primary" type="submit">Hifadhi Ratiba ya Mkutano</button>
+<button class="btn" type="reset">Futa Taarifa za Fomu</button>
+</div>
+</form>
+</section>
+
+<section class="panel">
+<div class="panel-head"><h3>Mikutano Iliyosajiliwa</h3><span>${meetings.length} mikutano</span></div>
+${table}
+</section>
+
+<section class="panel">
+<div class="panel-head"><h3>Taarifa kuhusu Majukwaa</h3><span>Muunganisho wa nje</span></div>
+<div class="grid module-grid">
+<div class="module-card"><div class="symbol" style="color:#3266a8">Z</div><h3>Zoom</h3><p>Sajili na jiunge na mikutano ya Zoom iliyopangwa nje ya mfumo huu.</p></div>
+<div class="module-card"><div class="symbol" style="color:#18794e">G</div><h3>Google Meet</h3><p>Sajili na jiunge na mikutano ya Google Meet.</p></div>
+<div class="module-card"><div class="symbol" style="color:#6264a7">T</div><h3>Microsoft Teams</h3><p>Sajili na jiunge na mikutano ya Microsoft Teams.</p></div>
+</div>
+</section>
+
+<div class="notice"><b>Mipaka ya utekelezaji:</b> Awamu hii inatoa usajili wa mikutano, upangaji wa ratiba, hifadhi ya rekodi za ndani, kumbukumbu za ukaguzi na viungo vya mikutano ya nje. Huduma ya moja kwa moja ya video/sauti, usawazishaji wa kalenda kiotomatiki na miunganisho ya API za watoa huduma hazijajumuishwa.</div>
+`;
+
+document.getElementById('vpMeetingForm').addEventListener('submit',function(e){
+e.preventDefault();
+const data=Object.fromEntries(new FormData(this).entries());
+
+try{
+const url=new URL(data.link);
+if(url.protocol!=='https:')throw Error('HTTPS required');
+
+const allowed={
+'Zoom':['zoom.us'],
+'Google Meet':['meet.google.com'],
+'Microsoft Teams':['teams.microsoft.com','teams.live.com']
+};
+
+const host=url.hostname.toLowerCase();
+const valid=allowed[data.platform].some(domain=>host===domain||host.endsWith('.'+domain));
+
+if(!valid){
+alert('Kiungo cha mkutano hakiendani na jukwaa lililochaguliwa. Tafadhali hakiki mtoa huduma na anwani ya kiungo.');
+return;
+}
+
+const meeting={
+...data,
+id:'VP-'+Date.now()+'-'+Math.random().toString(36).slice(2,7),
+created:new Date().toISOString()
+};
+
+if(!db.records.virtual)db.records.virtual=[];
+db.records.virtual.push(meeting);
+log('Mkutano umepangwa',meeting.title+' · '+meeting.platform);
+render();
+toast('Mkutano umepangwa kikamilifu.');
+
+}catch(err){
+alert('Tafadhali weka kiungo sahihi cha mkutano kinachotumia HTTPS.');
+}
+});
+
+return;
+}
+
+let html=active==='dashboard'?dashboard():
+active==='weekly'?weeklyPage():
+configs[active]?registry(active):
+active==='reports'?reports():
+active==='settings'?settings():
+active==='audit'?audit():
+modulePage(active);
+
+document.getElementById('view').innerHTML=html;
+}
+
+function openForm(id){
+formType=id;
+let c=configs[id];
+document.getElementById('modalTitle').textContent='Ongeza rekodi · '+c.title;
+document.getElementById('modalBody').innerHTML=`<div class="form-grid">${c.fields.map(fieldHTML).join('')}</div>`;
+document.getElementById('modalBackdrop').classList.add('show');
+}
+
+function closeModal(){document.getElementById('modalBackdrop').classList.remove('show')}
+function backdropClose(e){if(e.target.id==='modalBackdrop')closeModal()}
+
+document.getElementById('recordForm').addEventListener('submit',e=>{
+e.preventDefault();
+let data=Object.fromEntries(new FormData(e.target).entries());
+if(!db.records[formType])db.records[formType]=[];
+db.records[formType].push({...data,_created:new Date().toISOString()});
+log('Rekodi imeundwa',configs[formType].title);
+closeModal();
+render();
+toast('Rekodi imehifadhiwa katika kivinjari hiki.');
+});
+
+function deleteRecord(id,index){
+if(!confirm('Futa rekodi hii kutoka kwenye mfumo wa ndani?'))return;
+db.records[id].splice(index,1);
+log('Rekodi imefutwa',configs[id].title);
+saveDB();
+render();
+toast('Rekodi imefutwa.');
+}
+
+function filterTable(input){
+let q=input.value.toLowerCase();
+input.closest('.panel').querySelectorAll('tbody tr').forEach(r=>r.style.display=r.innerText.toLowerCase().includes(q)?'':'none');
+}
+
+function exportData(){
+let blob=new Blob([JSON.stringify({
+application:'Mfumo wa Kituo Kikuu cha Uongozi wa Huduma wa Power of God Fire Church - Kiswahili',
+version:'1.0',
+language:'sw',
+exportedAt:new Date().toISOString(),
+data:db
+},null,2)],{type:'application/json'});
+let a=document.createElement('a');
+a.href=URL.createObjectURL(blob);
+a.download='power-of-god-fire-church-kiswahili-backup.json';
+a.click();
+URL.revokeObjectURL(a.href);
+log('Takwimu zimehamishwa','Nakala rudufu ya JSON ya ndani');
+toast('Nakala rudufu imeandaliwa.');
+}
+
+function importData(e){
+let file=e.target.files[0];
+if(!file)return;
+let r=new FileReader();
+r.onload=()=>{
+try{
+let obj=JSON.parse(r.result);
+let incoming=obj.data||obj;
+if(!incoming.records||!incoming.audit)throw Error('Muundo wa nakala rudufu si sahihi');
+if(!confirm('Kuingiza nakala hii kutachukua nafasi ya rekodi zilizopo katika mfumo huu wa ndani. Unaendelea?'))return;
+db=incoming;
+saveDB();
+render();
+toast('Nakala rudufu imeingizwa.');
+}catch(err){
+alert('Uingizaji umeshindikana: '+err.message);
+}
+};
+r.readAsText(file);
+}
+
+function clearData(){
+if(!confirm('Hatua hii itafuta kabisa rekodi zote zilizohifadhiwa na mfumo huu katika kivinjari hiki. Tengeneza nakala rudufu kwanza. Unaendelea?'))return;
+db={records:{},audit:[]};
+saveDB();
+render();
+toast('Rekodi za ndani zimefutwa.');
+}
+
+function start(){
+ensureLeadershipIds();
+navBuild();
+render();
+}
+
+start();
+</script>
+</body>
+</html>
