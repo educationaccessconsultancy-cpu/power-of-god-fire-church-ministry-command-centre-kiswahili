@@ -26,7 +26,7 @@ button{cursor:pointer}
 .nav .ico{width:20px;text-align:center;font-size:15px;color:#d6bd88}
 .side-bottom{margin-top:auto;padding:15px 19px;border-top:1px solid #ffffff18;color:#9eabc0;font-size:10px}
 .side-bottom strong{display:block;color:#fff;font-size:11px;margin-bottom:3px}
-.main{margin-left:258px;min-height:100vh}
+.main{margin-left:258px;min-height:100vh;display:flex;flex-direction:column}
 .topbar{height:68px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 30px;position:sticky;top:0;z-index:10}
 .crumb{font-size:11px;color:var(--muted)}
 .crumb strong{color:var(--ink)}
@@ -34,7 +34,7 @@ button{cursor:pointer}
 .status{font-size:10px;color:var(--green);background:#eaf6ef;padding:6px 10px;border-radius:20px}
 .avatar{width:31px;height:31px;border-radius:50%;background:#e8edf5;color:var(--navy);display:grid;place-items:center;font-weight:800;font-size:11px}
 .menu-btn{display:none;border:0;background:none;font-size:21px;color:var(--navy)}
-.content{padding:27px 30px 45px;max-width:1500px;margin:auto}
+.content{padding:27px 30px 45px;max-width:1500px;margin:auto;width:100%;flex:1}
 .eyebrow{font-size:10px;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:#9b7837}
 .page-head{display:flex;justify-content:space-between;gap:15px;align-items:flex-start;margin-bottom:23px}
 .page-head h2{font-size:25px;line-height:1.2;margin:5px 0 5px;color:var(--navy);letter-spacing:-.035em}
@@ -111,6 +111,25 @@ td.empty{text-align:center;padding:28px;color:var(--muted)}
 .toast{position:fixed;bottom:20px;right:20px;background:#14233e;color:#fff;padding:11px 15px;border-radius:8px;font-size:11px;z-index:80;box-shadow:var(--shadow);display:none}
 .toast.show{display:block}
 .hidden{display:none!important}
+
+/* MAWASILIANO YA KANISA */
+.contact-section{background:#fff;border-top:1px solid var(--line);padding:30px;margin-top:20px}
+.contact-inner{max-width:1100px;margin:auto}
+.contact-heading{text-align:center;margin-bottom:22px}
+.contact-heading h2{font-size:19px;color:var(--navy);margin:6px 0}
+.contact-heading p{font-size:11px;color:var(--muted);margin:0}
+.contact-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.contact-card{background:#f7f9fc;border:1px solid var(--line);border-radius:10px;padding:17px;min-width:0}
+.contact-card h3{font-size:12px;color:var(--navy);margin:0 0 13px}
+.contact-card p{font-size:11px;line-height:1.8;color:#526174;margin:0 0 12px;overflow-wrap:anywhere}
+.contact-card strong{color:var(--navy)}
+.contact-phone{display:block;padding:8px 0;border-bottom:1px solid var(--line);font-size:12px;font-weight:700;color:#263f63;text-decoration:none}
+.contact-phone:last-child{border-bottom:0}
+.contact-phone:hover{color:#99752f}
+.developer-footer{background:#0b1425;color:#aebbd0;text-align:center;padding:19px 12px;border-top:1px solid #d7ad5755}
+.developer-footer strong{display:block;color:var(--gold2);font-size:12px;letter-spacing:2px;margin-bottom:5px}
+.developer-footer p{font-size:10px;margin:3px 0}
+.developer-footer a{color:var(--gold2);font-size:10px;text-decoration:none}
 @media(max-width:1050px){.metrics{grid-template-columns:repeat(2,1fr)}.module-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:760px){
 .sidebar{width:clamp(132px,38vw,220px);transform:none;transition:none}
@@ -124,6 +143,8 @@ td.empty{text-align:center;padding:28px;color:var(--muted)}
 .hero-tag{white-space:normal}
 .page-head h2{font-size:22px}
 .quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.contact-section{padding:22px 12px}
+.contact-grid{grid-template-columns:1fr}
 }
 @media(max-width:480px){
 .metrics{gap:9px}
@@ -168,6 +189,13 @@ Toleo 1.0 · Mfumo wa majaribio wa ndani
 </div>
 </header>
 <div class="content" id="view"></div>
+
+<!-- DEVELOPER ATTRIBUTION -->
+<footer class="developer-footer">
+<strong>AAMUSH TECHNOLOGIES</strong>
+<p>Dr. James K. Mushi, PhD — Developer</p>
+<a href="mailto:educationaccessconsultancy@gmail.com">educationaccessconsultancy@gmail.com</a>
+</footer>
 </main>
 </div>
 
@@ -197,7 +225,8 @@ const groups=[
 {label:'UONGOZI MKUU',items:[
 ['dashboard','⌂','Kituo Kikuu cha Uongozi'],
 ['bishop','♔','Ofisi ya Askofu'],
-['pulpit','▤','Mfumo wa Mimbari']
+['pulpit','▤','Mfumo wa Mimbari'],
+['contact','☎','Mawasiliano ya Kanisa']
 ]},
 {label:'UTAWALA WA KANISA',items:[
 ['leadership','♙','Uongozi na Utawala'],
@@ -236,6 +265,7 @@ const descriptions={
 weekly:'Ratiba ya huduma za kanisa kwa siku saba, ikijumuisha ibada za kila wiki na mikutano maalumu.',
 bishop:'Usimamizi wa juu wa kanisa, mwelekeo wa kimkakati na taarifa za siri za uongozi.',
 pulpit:'Eneo maalumu la maandalizi ya ibada na mahubiri kwa viongozi wa huduma walioidhinishwa.',
+contact:'Mawasiliano rasmi ya Power of God Fire Church – Chanika Sheraton, viongozi wa kanisa, mahali lilipo na njia za kuwasiliana.',
 leadership:'Muundo wa uongozi wa kanisa, uteuzi wa viongozi na majukumu yaliyokasimiwa.',
 members:'Daftari kuu la waumini na kumbukumbu za hali ya uanachama.',
 families:'Mahusiano ya familia, kumbukumbu za kaya na uhamisho kati ya makusanyiko.',
@@ -359,6 +389,49 @@ ${db.audit.length?`<div class="list">${db.audit.slice(0,7).map(x=>`<div class="l
 </section>
 </div>
 <div class="notice">Taarifa kuhusu mfumo: Toleo hili huhifadhi takwimu katika kivinjari hiki pekee. Bado halina uthibitishaji wa watumiaji, hifadhi ya seva, usimbaji fiche wa kumbukumbu za kichungaji, usawazishaji wa vifaa vingi au udhibiti wa upatikanaji wa kiwango cha uzalishaji. Usiingize taarifa nyeti za kichungaji au binafsi.</div>`;
+}
+
+/* UKURASA WA MAWASILIANO YA KANISA */
+function contactPage(){
+return `${pageHead('Mawasiliano ya Kanisa','Taarifa rasmi za mawasiliano ya Power of God Fire Church – Chanika Sheraton.')}
+<section class="hero">
+<div>
+<div class="eyebrow">POWER OF GOD FIRE CHURCH</div>
+<h3>Karibu Power of God Fire Church</h3>
+<p>Makao Makuu ya Kanisa · Chanika Sheraton · Dar es Salaam</p>
+</div>
+<div class="hero-tag">MAKAO MAKUU<br>CHANIKA SHERATON</div>
+</section>
+
+<div class="grid contact-grid">
+<section class="contact-card">
+<h3>UONGOZI WA KANISA</h3>
+<p><strong>Askofu Mkuu / Askofu Kiongozi</strong><br>
+Bishop Dankton Rudovick Rweikila</p>
+<p><strong>Mchungaji</strong><br>
+Pastor Charity Rudovick</p>
+</section>
+
+<section class="contact-card">
+<h3>MAHALI KANISA LILIPO</h3>
+<p><strong>Anwani</strong><br>
+24X2+JQQ, Sheraton Chanika Ilala, Dar es Salaam</p>
+<p><strong>Alama ya karibu</strong><br>
+Nyuma ya kituo cha mafuta cha Oilcom.</p>
+</section>
+
+<section class="contact-card">
+<h3>SIMU RASMI ZA KANISA</h3>
+<a class="contact-phone" href="tel:+255658612922">0658 612 922</a>
+<a class="contact-phone" href="tel:+255658612920">0658 612 920</a>
+<a class="contact-phone" href="tel:+255717538499">+255 717 538 499</a>
+<a class="contact-phone" href="tel:+255753230680">+255 753 230 680</a>
+</section>
+</div>
+
+<div class="notice" style="margin-top:16px">
+Kwa mawasiliano ya kanisa, tumia namba yoyote kati ya namba rasmi zilizoorodheshwa hapo juu. Umiliki binafsi wa kila namba haujabainishwa katika ukurasa huu.
+</div>`;
 }
 
 const configs={
@@ -770,6 +843,7 @@ return;
 }
 
 let html=active==='dashboard'?dashboard():
+active==='contact'?contactPage():
 active==='weekly'?weeklyPage():
 configs[active]?registry(active):
 active==='reports'?reports():
